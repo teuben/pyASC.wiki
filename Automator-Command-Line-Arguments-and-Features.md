@@ -1,4 +1,4 @@
-# Automator Command Line Arguments and Features
+# Automator Command Line Arguments and Features #
 
 **Note: This isn't finished yet.  Features are subject to change.**
 
@@ -12,13 +12,11 @@
 - -f: Overwrite.  Defaults to false.  *Right now the program crashes if the name of the file the camera is currently writing matches the name of a file in the directory it's writing to (if set to false).*
 - -v: Verbose.  *Not yet implemented.*
 
-# Other Features (That Are Currently Working)
+# Other Features #
 
 - Automatically records the date and time the picture was taken in the FITS header.  *May later allow formatting options in command line.*
-- 
 
-
-# Planned/Possible Future Features
+# Planned/Possible Future Features #
 
 - Automatic adjustment of exposure time based on lighting levels in previously taken pictures.
 - Creation of new directory if input directory does not exist.
