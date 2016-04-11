@@ -2,7 +2,7 @@
 
 **Note: This isn't finished yet.  Features are subject to change.**
 
-- -d: Directory.  Where you want to save the pictures the camera takes.
+- -d: Directory.  Where you want to save the pictures the camera takes.  *String length currently capped at 100.*
 - -t: Template for file name.  Default is "IMG%05d.fits"
 - -o: Observatory name.  Recorded in the FITS header.
 - -e: Length of desired exposure time in seconds.
