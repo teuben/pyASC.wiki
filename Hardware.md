@@ -2,15 +2,15 @@
 * http://www.sxccd.com/oculus-all-sky-camera
 * http://www.sxccd.com/handbooks/Oculus_handbook.pdf
 * 5 purchased
-  * #195 (180*, MD01) (installed at UMD Obs, need to check)
-  * #196 (180*, HASC01) (--> Haiti... Peter is ordering one using HASC to replace)
-  * #197 (180*, MD0?) (Peter testing)
-  * #198 (180*, MD0?)
-  * #199 (180*, MD0?) (James testing)
+  * SN OC 0195 (180*, MD01) (installed at UMD Obs, need to check)
+  * SN OC 0196 (180*, HASC01) (--> Haiti... Peter is ordering one using HASC to replace)
+  * SN OC 0197 (180*, MD0?) (Peter testing)
+  * SN OC 0198 (180*, MD0?)
+  * SN OC 0199 (180*, MD0?)
 * 1 donated
-  *      (150*, MD0?)
+  *      (150*, MD0?) (at Obs on shelf)
 * HASC order
-  *      (150*, MD0?)
+  * SN OC 0223 (150*, MD0?) (to replace one for Haiti -- HASC01)
 
 ## Control Computer
 
