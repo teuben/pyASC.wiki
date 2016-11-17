@@ -8,7 +8,7 @@
   * SN OC 0198 (180*, MD0?)
   * SN OC 0199 (180*, MD0?)
 * 1 donated
-  *      (150*, MD0?) (at Obs on shelf)
+  * SN OC 0103 (150*, MD0?) (at Obs on shelf)
 * HASC order
   * SN OC 0223 (150*, MD0?) (to replace one for Haiti -- HASC01)
 
