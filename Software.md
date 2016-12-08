@@ -25,7 +25,11 @@ If I had to do this with 6 cameras, this would be extremely tedious and time-con
 There is an SDK available from Starlight Xpress. Using the C++ and Python...
 
 
-
 ### Linux based
 
 ### Visual Basic
+
+
+### Test/Sample Data
+http://www.astro.umd.edu/openhouse/obs-data/allsky/                       :: data uploaded 
+http://www.astro.umd.edu/openhouse/obs-data/allsky/20151108_MD01_raw.zip  :: nice, bright bolide in image1329
